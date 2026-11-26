@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* HEADER AND NAVIGATION CSS */
+        header {
+            background-color: #101d35;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            color: #00c3ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00c3ff;
+        }
+
+            #contact {
+            padding: 60px 10%;
+            background-color: white;
+            text-align: center;
+        }
+
+        #contact h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #101d35;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact-form button {
+            background-color: #00aaff;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #0077aa;
+        }
+
+        /* FOOTER CSS */
+        footer {
+            background-color: #101d35;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE CSS */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            #home h2 {
+                font-size: 28px;
+            }
+        }
+</style>
+<body>
+    <header>
+        <h1>PhoneHub</h1>
+
+        <nav>
+            <a href="/">Home</a>
+             <a href="/about">About</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Have questions? Send us a message.</p>
+
+        <div class="contact-form">
+
+            <form action="#" method="post">
+
+                <input type="text"
+                placeholder="Enter Your Name" required>
+
+                <input type="email"
+                placeholder="Enter Your Email" required>
+
+                <input type="text"
+                placeholder="Enter Your Phone Number">
+
+                <textarea rows="5"
+                placeholder="Write Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+    </section>
+ 
+</body>
+</html>
